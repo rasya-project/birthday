@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HALAMAN PEMBUKA -->
+    <div class="intro" id="intro">
+        <div class="intro-box">
+            <h1>A Special Day</h1>
+            <p>Someone has a surprise for you...</p>
+            <button onclick="mulaiWebsite()">Buka Hadiah</button>
+        </div>
+    </div>
+
+    <!-- KARTU ULANG TAHUN -->
+    <main class="card">
+
+        <h1>Happy Birthday!</h1>
+        <h2>Untuk Seseorang Spesial</h2>
+
+        <div class="cake">🎂</div>
+
+        <p class="deskripsi">
+            Semoga hari ini menjadi hari yang indah!
+        </p>
+
+        <button onclick="bukaUcapan()">
+            Buka Ucapan
+        </button>
+
+        <p id="pesan"></p>
+
+        <button id="tombolSurat"
+                onclick="bukaSurat()">
+            Buka Surat Rahasia
+        </button>
+
+        <div id="surat">
+            <h2>Surat Untukmu</h2>
+
+            <p>
+                Hari ini adalah hari spesialmu.
+                Semoga kebahagiaan selalu menyertaimu.
+                Jangan berhenti mengejar impianmu!
+            </p>
+
+            <p class="penutup">- Dari Seseorang</p>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+<audio id="musikBirthday" src="birthday.mp3" loop></audio>
+
+</body>
+</html>
+

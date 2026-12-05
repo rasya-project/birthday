@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6c63ff, #a78bfa);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.card h1 {
+    color: #6c63ff;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 25px 0;
+}
+
+.deskripsi {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    background: #5746d8;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#pesan {
+    display: none;
+    color: #6c63ff;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+#tombolSurat {
+    display: none;
+    background: #ff6699;
+}
+
+#surat {
+    display: none;
+    margin-top: 20px;
+    padding: 25px;
+    background: #f3efff;
+    border-radius: 18px;
+    line-height: 1.8;
+    color: #444;
+}
+
+#surat.show {
+    display: block;
+    animation: muncul 0.6s ease;
+}
+
+#surat h2 {
+    color: #6c63ff;
+}
+
+.penutup {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* HALAMAN PEMBUKA */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #5746d8, #a78bfa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 5000;
+}
+
+.intro-box {
+    background: white;
+    width: 100%;
+    max-width: 350px;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.intro-box h1 {
+    color: #6c63ff;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* BALON */
+
+.balon {
+    position: fixed;
+    bottom: -80px;
+    z-index: 1000;
+    pointer-events: none;
+    animation: naik 6s linear forwards;
+}
+
+@keyframes naik {
+    to {
+        transform: translateY(-120vh);
+    }
+}
+
+/* CONFETTI */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    z-index: 1001;
+    pointer-events: none;
+    animation: jatuh 4s linear forwards;
+}
+
+@keyframes jatuh {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
